@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+dist/
+*.spec
+FocusExtractor.exe
+
+# Runtime output
+Output/
+Logs/
+state.json
+
+# Python cache
+__pycache__/
+*.py[cod]
